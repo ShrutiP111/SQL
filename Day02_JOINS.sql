@@ -111,21 +111,6 @@ FROM Employees e
 LEFT JOIN Employees m
     ON e.manager_id = m.employee_id;
 
--- =========================================================
--- PRACTICE QUESTIONS
--- Try to write the queries yourself before checking solutions.
--- =========================================================
-
--- Q1. Display employee names and their department names using INNER JOIN.
-
--- Q2. Display all employees, even if they do not belong to a department.
-
--- Q3. Display all departments, even if no employee works in them.
-
--- Q4. Find the names of employees who work in the HR department.
-
--- Q5. Display employee name, department name, and salary in descending
---     order of salary.
 
 -- Q6. Display each employee's name and their manager's name using SELF JOIN.
 
