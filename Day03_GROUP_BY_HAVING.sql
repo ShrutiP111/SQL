@@ -1,5 +1,4 @@
 
-
 CREATE TABLE Employees (
     employee_id INT PRIMARY KEY,
     employee_name VARCHAR(50),
