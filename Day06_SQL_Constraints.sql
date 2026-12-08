@@ -1,6 +1,3 @@
--- SQL DAILY PRACTICE - DAY 06
--- Topic: SQL Constraints | Database: MySQL
--- File: Day06_SQL_Constraints.sql
 
 CREATE DATABASE IF NOT EXISTS SQL_Daily_Practice;
 USE SQL_Daily_Practice;
