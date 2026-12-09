@@ -1,5 +1,3 @@
-
-
 CREATE DATABASE IF NOT EXISTS SQL_Daily_Practice;
 USE SQL_Daily_Practice;
 
