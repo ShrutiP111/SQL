@@ -1,4 +1,3 @@
-
 -- File: Day04_GROUP_BY_HAVING.sql
 
 CREATE DATABASE IF NOT EXISTS SQL_Daily_Practice;
