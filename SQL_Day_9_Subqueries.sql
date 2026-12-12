@@ -1,7 +1,3 @@
--- Sample tables:
--- Employees(employee_id, employee_name, department_id, salary, city)
--- Departments(department_id, department_name)
-
 -- 1. Display employees whose salary is greater than the average salary.
 SELECT *
 FROM Employees
