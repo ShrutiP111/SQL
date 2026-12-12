@@ -1,6 +1,3 @@
--- SQL DAY 11: JOINS IN MYSQL
--- Topics: INNER JOIN, LEFT JOIN, RIGHT JOIN, CROSS JOIN, SELF JOIN
-
 CREATE DATABASE IF NOT EXISTS day11_practice;
 USE day11_practice;
 
@@ -124,23 +121,4 @@ FROM departments d
 LEFT JOIN employees e ON d.department_id = e.department_id
 WHERE e.employee_id IS NULL;
 
--- PRACTICE QUESTIONS
--- Q1. Display employee names with department names using INNER JOIN.
--- Q2. Display all employees and their departments using LEFT JOIN.
--- Q3. Display all departments and their employees using RIGHT JOIN.
--- Q4. Display employee names and manager names using SELF JOIN.
--- Q5. Find employees working in the HR department.
--- Q6. Find employees earning more than 45000 with department names.
--- Q7. Count employees in each department.
--- Q8. Find departments without employees.
--- Q9. Display employee names with their project names.
--- Q10. Find total salary department-wise using JOIN and GROUP BY.
 
--- QUICK REVISION
--- INNER JOIN: matching rows from both tables.
--- LEFT JOIN: all rows from the left table and matching right rows.
--- RIGHT JOIN: all rows from the right table and matching left rows.
--- CROSS JOIN: every possible combination.
--- SELF JOIN: a table joined with itself.
--- ON: specifies the matching condition.
--- END OF SQL DAY 11
