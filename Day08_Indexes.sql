@@ -1,4 +1,3 @@
-
 -- 1. Create a sample table
 CREATE DATABASE IF NOT EXISTS SQL_Day08;
 USE SQL_Day08;
