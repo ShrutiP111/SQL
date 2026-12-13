@@ -1,7 +1,3 @@
--- SQL DAY 14: SUBQUERIES IN MYSQL
--- Topics: Single-row, multiple-row, correlated subqueries,
--- IN, NOT IN, EXISTS, NOT EXISTS, ANY, ALL, derived tables.
-
 CREATE DATABASE IF NOT EXISTS day14_practice;
 USE day14_practice;
 
@@ -159,25 +155,3 @@ WHERE department_id IN (
     HAVING COUNT(*) > 1
 );
 
--- PRACTICE QUESTIONS
--- Q1. Find employees earning more than the average salary.
--- Q2. Find employee(s) receiving the highest salary.
--- Q3. Find employees in IT using IN.
--- Q4. Find employees earning less than the average salary.
--- Q5. Find employees earning more than their department average.
--- Q6. Find departments with no employees using NOT EXISTS.
--- Q7. Find departments with employees using EXISTS.
--- Q8. Find the second-highest distinct salary using a subquery.
--- Q9. Find employees earning more than Priya.
--- Q10. Find departments whose average salary is above company average.
-
--- QUICK REVISION
--- Subquery: A query inside another query.
--- IN: Matches a value in a list returned by a subquery.
--- NOT IN: Excludes values in a returned list.
--- EXISTS: True if the subquery returns at least one row.
--- NOT EXISTS: True if the subquery returns no rows.
--- ANY: Comparison is true for at least one returned value.
--- ALL: Comparison is true for every returned value.
--- Correlated subquery: Refers to a column from the outer query.
--- END OF SQL DAY 14
