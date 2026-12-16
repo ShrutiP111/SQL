@@ -1,6 +1,3 @@
--- SQL DAY 16: WINDOW FUNCTIONS (MySQL 8.0+)
--- Topics: ROW_NUMBER(), RANK(), DENSE_RANK(), PARTITION BY
-
 CREATE TABLE Employee_Window (
     emp_id INT PRIMARY KEY,
     emp_name VARCHAR(50),
@@ -42,13 +39,3 @@ SELECT emp_name, department, salary,
            ORDER BY salary DESC
        ) AS dense_salary_rank
 FROM Employee_Window;
-
--- IMPORTANT NOTES:
--- ROW_NUMBER(): assigns a unique sequential number to every row.
--- RANK(): ties share a rank; the next rank may have a gap.
--- DENSE_RANK(): ties share a rank; the next rank has no gap.
--- PARTITION BY: divides rows into groups for window calculations.
--- ORDER BY inside OVER(): defines the order used by the function.
--- MySQL supports window functions from version 8.0.
---
--- PRACTICE: Change salaries and observe how the rankings change.
