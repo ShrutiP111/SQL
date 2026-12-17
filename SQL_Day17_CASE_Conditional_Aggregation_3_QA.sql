@@ -1,15 +1,3 @@
--- SQL Day 17: CASE Statement and Conditional Aggregation
--- Practice questions with answers
--- Database: MySQL 8.0+
-
--- Sample table:
--- Employees(EmployeeID, EmployeeName, Department, Salary, City)
-
--- Question 1:
--- Display each employee's name, salary, and a salary category:
--- High Salary for salary >= 70000, Medium Salary for salary >= 40000,
--- otherwise Low Salary.
-
 SELECT
     EmployeeName,
     Salary,
@@ -48,6 +36,3 @@ SELECT
     SUM(CASE WHEN Salary < 50000 THEN 1 ELSE 0 END) AS Employees_Below_50000
 FROM Employees
 GROUP BY Department;
-
-
--- Day 17 completed: CASE expressions and conditional aggregation.
