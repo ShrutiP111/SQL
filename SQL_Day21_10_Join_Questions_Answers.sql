@@ -1,6 +1,3 @@
--- SQL Day 21: 10 Join Practice Questions and Answers
--- Database: MySQL 8.0+
---
 -- Sample tables:
 -- Employees(EmployeeID, EmployeeName, DepartmentID, ManagerID, Salary, City)
 -- Departments(DepartmentID, DepartmentName, Location)
@@ -82,6 +79,3 @@ INNER JOIN Departments d
     ON e.DepartmentID = d.DepartmentID
 INNER JOIN Projects p
     ON d.DepartmentID = p.DepartmentID;
-
-
--- End of 10 SQL Join Practice Questions and Answers.
