@@ -1,5 +1,3 @@
--- SQL Day 22: Self Join
--- 10 Practice Questions with Answers | MySQL 8.0+
 -- Sample table: Employees(EmployeeID, EmployeeName, ManagerID, DepartmentID, Salary, City)
 -- ManagerID refers to EmployeeID in the same Employees table.
 
