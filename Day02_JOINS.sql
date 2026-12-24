@@ -1,10 +1,3 @@
--- =========================================================
--- SQL DAILY PRACTICE - DAY 02
--- Topic: SQL JOINS
--- Database: MySQL
--- File: Day02_JOINS.sql
--- =========================================================
-
 -- 1. Create and select a database
 CREATE DATABASE IF NOT EXISTS SQL_Daily_Practice;
 USE SQL_Daily_Practice;
@@ -110,10 +103,3 @@ SELECT
 FROM Employees e
 LEFT JOIN Employees m
     ON e.manager_id = m.employee_id;
-
-
--- Q6. Display each employee's name and their manager's name using SELF JOIN.
-
--- =========================================================
--- END OF DAY 02
--- =========================================================
