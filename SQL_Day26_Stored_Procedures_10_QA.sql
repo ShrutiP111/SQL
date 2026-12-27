@@ -1,6 +1,3 @@
--- SQL Day 26: Stored Procedures - 10 Questions and Answers
--- Database style: MySQL
--- Sample table used:
 -- Employees(EmployeeID, EmployeeName, DepartmentID, Salary)
 
 -- Q1. What is a Stored Procedure?
@@ -98,5 +95,3 @@ DELIMITER ;
 
 CALL GetEmployeesBySalaryRange(20000, 50000);
 
--- Note: Run each CREATE PROCEDURE statement once.
--- The Employees table must exist before running these examples.
