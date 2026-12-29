@@ -1,7 +1,3 @@
--- SQL Day 27: Triggers - 10 Questions and Answers
--- Database: MySQL
--- Required table: Employees(EmployeeID, EmployeeName, DepartmentID, Salary)
-
 -- Create an audit table for trigger examples.
 CREATE TABLE IF NOT EXISTS EmployeeAudit (
     AuditID INT AUTO_INCREMENT PRIMARY KEY,
@@ -87,9 +83,3 @@ DROP TRIGGER IF EXISTS BeforeEmployeeInsert;
 SELECT ActionType, COUNT(*) AS TotalActions
 FROM EmployeeAudit
 GROUP BY ActionType;
-
--- Notes:
--- Run each CREATE TRIGGER statement only once.
--- The Employees table must exist before creating these triggers.
--- Triggers execute automatically; they are not run using CALL.
--- MySQL triggers are row-level and use FOR EACH ROW.
